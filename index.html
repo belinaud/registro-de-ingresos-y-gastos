@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Ingresos y Gastos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Registrar Ingresos y Gastos</h1>
+
+        <!-- Sección: cómo usar la página -->
+        <section id="como-usar">
+            <h2>¿Cómo usar esta página?</h2>
+            <p>Esta página te ayuda a llevar el control de tu dinero. Cargá lo que ganás y lo que gastás, y el resumen te dice cuánto te queda.</p>
+            <ol>
+                <li>Cargá tus ingresos con una descripción y un monto.</li>
+                <li>Cargá tus gastos, elegí la categoría y escribí el monto.</li>
+                <li>Mirá el resumen para conocer tu saldo.</li>
+            </ol>
+        </section>
+
+        <!-- Sección: ingresos -->
+        <section id="seccion-ingreso">
+            <h2>Agregar Ingreso</h2>
+            <p>Anotá cada dinero que recibís: sueldo, regalos, ventas, etc.</p>
+
+            <form id="form-ingreso">
+                <label for="descripcion-ingreso">Descripción del Ingreso:</label>
+                <input type="text" id="descripcion-ingreso" placeholder="Describa su Ingreso" required>
+
+                <label for="monto-ingreso">Monto:</label>
+                <input type="number" id="monto-ingreso" step="0.01" required>
+
+                <button type="submit">Agregar Ingreso</button>
+            </form>
+
+            <table id="tabla-ingresos">
+                <thead>
+                    <tr>
+                        <th>Descripción</th>
+                        <th>Monto</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Aquí se agregarán los ingresos -->
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Sección: gastos -->
+        <section id="seccion-gasto">
+            <h2>Agregar Gasto</h2>
+            <p>Anotá cada gasto y elegí a qué categoría pertenece.</p>
+
+            <form id="form-gasto">
+                <label for="descripcion-gasto">Descripción del Gasto:</label>
+                <input type="text" id="descripcion-gasto" placeholder="Describa su Gasto" required>
+
+                <label for="monto-gasto">Monto:</label>
+                <input type="number" id="monto-gasto" step="0.01" required>
+
+                <fieldset class="opciones-radio">
+                    <legend>Categoría:</legend>
+                    <input type="radio" id="cat-comida" name="categoria" value="Comida" checked>
+                    <label for="cat-comida">Comida</label>
+
+                    <input type="radio" id="cat-transporte" name="categoria" value="Transporte">
+                    <label for="cat-transporte">Transporte</label>
+
+                    <input type="radio" id="cat-otros" name="categoria" value="Otros">
+                    <label for="cat-otros">Otros</label>
+                </fieldset>
+
+                <button type="submit">Agregar Gasto</button>
+            </form>
+
+            <table id="tabla-gastos">
+                <thead>
+                    <tr>
+                        <th>Descripción</th>
+                        <th>Categoría</th>
+                        <th>Monto</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Aquí se agregarán los gastos -->
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Sección: resumen -->
+        <section id="seccion-resumen">
+            <h2>Resumen</h2>
+            <p>Acá vas a ver el total ingresado, el total gastado y tu saldo.</p>
+
+            <div id="resultado" class="hide"></div>
+
+            <button type="button" id="btn-limpiar" class="btn-limpiar">Limpiar todo</button>
+        </section>
+
+        <!-- Sección: consejos -->
+        <section id="consejos">
+            <h2>Consejos para ahorrar</h2>
+            <p>Algunas ideas simples para cuidar tu dinero:</p>
+            <ul>
+                <li>Anotá todos tus gastos, incluso los más chicos.</li>
+                <li>Separá primero un monto para ahorrar y gastá el resto.</li>
+                <li>Revisá tu saldo al menos una vez por semana.</li>
+            </ul>
+            <p>
+                Más información sobre
+                <a href="https://es.wikipedia.org/wiki/Presupuesto" target="_blank" rel="noopener noreferrer">cómo armar un presupuesto</a>
+                (se abre en una pestaña nueva).
+            </p>
+        </section>
+
+        <footer>
+            <p>Belinaud Roberto <a href="https://www.iesmb.edu.ar">IES "Manuel Belgrano"–Instituto Superior Manuel Belgrano</a>
+            </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

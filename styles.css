@@ -1,0 +1,151 @@
+body {
+    font-family: "Courier New", monospace;
+    background-color: #7FB3D5;
+    margin: 0;
+    padding: 20px 0;
+}
+
+/* Contenido principal centrado y con ancho máximo */
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #CACFD2;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+h1, h2, h3, label, tr, legend, p {
+    text-align: center;
+    color: #010100;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="number"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Botones de radio */
+fieldset.opciones-radio {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.opciones-radio label {
+    display: inline-block;
+    margin: 0 10px 0 4px;
+    font-weight: normal;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #F1F38E;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #F5FABC;
+}
+
+.btn-eliminar {
+    width: auto;
+    padding: 6px 10px;
+    background-color: #E74C3C;
+    color: white;
+}
+
+.btn-eliminar:hover {
+    background-color: #EC7063;
+}
+
+.btn-limpiar {
+    margin-top: 15px;
+    background-color: #D5D8DC;
+    border: 1px solid #7F8C8D;
+}
+
+/* Listas */
+ol, ul {
+    text-align: left;
+    color: #010100;
+    max-width: 480px;
+    margin: 0 auto 15px auto;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+#tabla-ingresos th {
+    background-color: #4CAF50;
+}
+
+#tabla-gastos th {
+    background-color: #FA2B15;
+}
+
+/* Resumen */
+#resultado {
+    margin-top: 20px;
+    padding: 10px;
+    text-align: center;
+    font-size: 20px;
+    background-color: #E5E8E8;
+    border-radius: 4px;
+}
+
+#resultado h3 {
+    margin: 8px 0;
+}
+
+.saldo-positivo {
+    color: #1E8449;
+}
+
+.saldo-negativo {
+    color: #C0392B;
+}
+
+/* Clase para ocultar elementos (se usa desde JavaScript) */
+.hide {
+    display: none;
+}
+
+footer {
+    font-family: "Sanvito", monospace;
+    font-size: larger;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
