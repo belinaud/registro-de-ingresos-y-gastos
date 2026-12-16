@@ -74,12 +74,9 @@ Las contribuciones son bienvenidas. Para colaborar:
 
 1. Hacé un fork del repositorio.
 2. Creá una rama para tu cambio:
-bash
 git checkout -b mi-mejora
 3. Hacé tus cambios y guardalos con un commit descriptivo:
-bash
 git commit -m "Describe el cambio realizado"
 4. Subí la rama a tu fork:
-bash
 git push origin mi-mejora
 5. Abrí un Pull Request explicando qué cambiaste y por qué.
