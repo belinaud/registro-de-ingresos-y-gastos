@@ -67,3 +67,19 @@ Para usar la página:
 4. Si te equivocás, eliminá el movimiento con el botón "Eliminar" o usá "Limpiar todo" para empezar de nuevo.
 
 Los datos se guardan solo en la memoria del navegador: si se recarga la página, se pierden.
+
+## Contribuciones
+
+** Las contribuciones son bienvenidas. Para colaborar:
+
+Hacé un fork del repositorio.
+Creá una rama para tu cambio:
+bash
+git checkout -b mi-mejora
+Hacé tus cambios y guardalos con un commit descriptivo:
+bash
+git commit -m "Describe el cambio realizado"
+Subí la rama a tu fork:
+bash
+git push origin mi-mejora
+Abrí un Pull Request explicando qué cambiaste y por qué.
