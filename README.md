@@ -70,7 +70,7 @@ Los datos se guardan solo en la memoria del navegador: si se recarga la página,
 
 ## Contribuciones
 
-** Las contribuciones son bienvenidas. Para colaborar:
+Las contribuciones son bienvenidas. Para colaborar:
 
 Hacé un fork del repositorio.
 Creá una rama para tu cambio:
