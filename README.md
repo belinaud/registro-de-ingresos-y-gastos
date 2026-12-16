@@ -72,14 +72,14 @@ Los datos se guardan solo en la memoria del navegador: si se recarga la página,
 
 Las contribuciones son bienvenidas. Para colaborar:
 
-Hacé un fork del repositorio.
-Creá una rama para tu cambio:
+1. Hacé un fork del repositorio.
+2. Creá una rama para tu cambio:
 bash
 git checkout -b mi-mejora
-Hacé tus cambios y guardalos con un commit descriptivo:
+3. Hacé tus cambios y guardalos con un commit descriptivo:
 bash
 git commit -m "Describe el cambio realizado"
-Subí la rama a tu fork:
+4. Subí la rama a tu fork:
 bash
 git push origin mi-mejora
-Abrí un Pull Request explicando qué cambiaste y por qué.
+5. Abrí un Pull Request explicando qué cambiaste y por qué.
